@@ -10,9 +10,11 @@ venv/
 .vscode/
 
 # Sims 4 Community Library / decompiled & build outputs
-EA/
 custom_scripts_for_decompile/_decompiled/
 Release/
 *.ts4script
 *.zip
 *.log
+/EA/
+
+
