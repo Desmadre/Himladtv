@@ -1,7 +1,7 @@
 import inspect
 from interactions.base.picker_interaction import PickerSuperInteraction
 from sims4.commands import Command, CommandType, cheat_output
-from Scripts.Himladtv.logger import ModLogger
+from Himladtv.logger import ModLogger
 
 # Cambio de instancia Gloobal a Local
 logger = ModLogger()

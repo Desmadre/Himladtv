@@ -6,7 +6,7 @@ import sims4.commands
 from sims4.resources import Types
 
 try:
-    from ..config import HimladTVBaseConfig
+    from Himladtv.config import HimladTVBaseConfig
 except ImportError:
     HimladTVBaseConfig = None
 
