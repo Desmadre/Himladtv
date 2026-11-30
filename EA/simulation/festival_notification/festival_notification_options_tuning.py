@@ -1,0 +1,7 @@
+import sims4from sims4.common import Packfrom sims4.localization import TunableLocalizedStringfrom sims4.tuning.dynamic_enum import DynamicEnumfrom sims4.tuning.tunable_base import ExportModesfrom sims4.tuning.tunable import TunableList, TunableTuple, TunableEnumEntrylogger = sims4.log.Logger('Festival Notification Options', default_owner='pmatuck')
+class FestivalNotificationOptionKey(DynamicEnum, export_modes=(ExportModes.ClientBinary, ExportModes.ServerXML)):
+    INVALID = 0
+
+class FestivalNotificationOptionsTuning:
+    FESTIVAL_NOTIFICATION_OPTIONS = TunableList(description='Festival Notification Option description.', tunable=TunableTuple(option_key=TunableEnumEntry(description='Unique key for option identification.', tunable_type=FestivalNotificationOptionKey, default=FestivalNotificationOptionKey.INVALID), required_pack=TunableEnumEntry(description='Required pack for the respective festival.', tunable_type=Pack, default=Pack.BASE_GAME), title_text=TunableLocalizedString(description='Option item title.'), description_text=TunableLocalizedString(description='Option item description.'), export_class_name='FestivalNotificationOptionsData'), export_modes=ExportModes.ClientBinary)
+
